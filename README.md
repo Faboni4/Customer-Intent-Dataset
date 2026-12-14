@@ -5,13 +5,25 @@ A multi-class **Intent Classification** dataset of e-commerce and customer suppo
 
 * **Annotation Tool:** Label Studio
 * **Task Type:** Multi-Class Intent Classification (Customer Support Routing)
-* **Export Format:** CSV
 * **Intent Classes:** `ORDER_STATUS`, `TECH_ISSUE`, `REFUND`, `PRODUCT_QUESTION`, `OTHER`
+* **Dataset Scale:** 110 annotated customer support messages
 
 ---
 
 ## Annotation Preview
 ![Label Studio Intent Preview](examples/Intent-Screenshot.png)
+
+---
+
+## Intent Label Schema
+
+| Intent Label | Definition |
+| :--- | :--- |
+| **`ORDER_STATUS`** | Inquiries regarding shipping progress, delivery timelines, or missing packages. |
+| **`TECH_ISSUE`** | Bug reports, app crashes, login/account errors, or system tracking discrepancies. |
+| **`REFUND`** | Requests for money back, returns, or compensation for damaged goods. |
+| **`PRODUCT_QUESTION`** | Pre-purchase questions about product specs, features, compatibility, or sizing. |
+| **`OTHER`** | General compliments, store location inquiries, or messages outside core support categories. |
 
 ---
 
